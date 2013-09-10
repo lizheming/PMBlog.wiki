@@ -11,4 +11,4 @@ PMBlog是一款基于PHP的静态化网站（博客）生成程序，与Jekyll�
 PMBlog 使用了开源的模板引擎Twig，在此表示感谢。
 
 ## How to make a theme
-[[API]]
+[[如何自定义模板]]
